@@ -1,0 +1,12 @@
+# Laravel
+backend/vendor/
+backend/.env
+backend/storage/*.key
+backend/public/hot
+backend/public/storage
+
+# React
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local
